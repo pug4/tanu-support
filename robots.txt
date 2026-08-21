@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pug4.github.io/tanu-support/sitemap.xml
+

@@ -1,0 +1,51 @@
+name: Tanu support request
+description: Report a general issue without sharing private or sensitive information.
+title: "Support: "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Tanu. This issue will be public.
+
+        **Do not include cycle details, health information, photos, private messages, passwords, verification codes, email addresses, access tokens, or other sensitive content.** If a private follow-up is needed, say so without posting the information.
+  - type: input
+    id: version
+    attributes:
+      label: Tanu version
+      description: Find this in the app or TestFlight. Do not include account identifiers.
+      placeholder: 1.0 (1)
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version
+      placeholder: iOS 26.0
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the behavior without copying private content.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the screens or actions, but omit private content.
+      placeholder: |
+        1. Opened …
+        2. Tapped …
+        3. Saw …
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included sensitive or private information in this public request.
+          required: true
+
