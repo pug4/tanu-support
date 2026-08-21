@@ -54,16 +54,10 @@ a:hover { color: var(--coral); }
 }
 
 .brand-mark {
-  align-items: center;
-  background: var(--coral);
-  border-radius: 50%;
-  box-shadow: inset -8px -8px 0 rgba(126, 54, 42, 0.12);
-  color: white;
-  display: inline-flex;
-  font-size: 0.76rem;
+  border-radius: 9px;
+  box-shadow: 0 3px 10px rgba(70, 61, 48, 0.16);
   height: 36px;
-  justify-content: center;
-  letter-spacing: 0;
+  object-fit: cover;
   width: 36px;
 }
 
@@ -109,27 +103,16 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
 .button.primary { background: var(--ink); color: white; }
 .button:hover { background: var(--coral); border-color: var(--coral); color: white; }
 
-.orbit {
+.app-icon-shell {
   aspect-ratio: 1;
-  background: var(--sage-pale);
-  border: 1px solid rgba(36, 48, 43, 0.08);
-  border-radius: 50%;
+  background: var(--paper-strong);
+  border: 1px solid var(--line);
+  border-radius: 30%;
   box-shadow: var(--shadow);
-  display: grid;
-  place-items: center;
-  position: relative;
+  overflow: hidden;
+  padding: 7%;
 }
-.orbit::before, .orbit::after {
-  background: var(--coral);
-  border-radius: 50%;
-  content: "";
-  height: 34%;
-  position: absolute;
-  width: 34%;
-}
-.orbit::before { left: 22%; transform: rotate(-8deg); }
-.orbit::after { background: var(--sage); right: 22%; transform: rotate(8deg); }
-.orbit span { color: white; font-size: clamp(1.6rem, 4vw, 3rem); font-weight: 900; position: relative; z-index: 1; }
+.app-icon { border-radius: 24%; display: block; height: 100%; object-fit: cover; width: 100%; }
 
 .cards { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); padding-bottom: 80px; }
 .card {
@@ -206,7 +189,7 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
   .site-header { align-items: flex-start; gap: 18px; }
   .nav { gap: 10px 14px; justify-content: flex-end; }
   .hero { grid-template-columns: 1fr; padding-top: 48px; }
-  .orbit { margin: 0 auto; max-width: 280px; width: 74%; }
+  .app-icon-shell { margin: 0 auto; max-width: 280px; width: 74%; }
   .cards { grid-template-columns: 1fr; }
 }
 
@@ -218,4 +201,3 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
